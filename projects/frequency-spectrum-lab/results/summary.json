@@ -1,0 +1,10 @@
+{
+  "samples": 128,
+  "sample_rate_hz": 128.0,
+  "duration_seconds": 1.0,
+  "bin_spacing_hz": 1.0,
+  "mean": 0.2,
+  "ac_rms": 0.5385164807134504,
+  "dominant_frequency_hz": 8.0,
+  "dominant_amplitude": 0.7
+}
